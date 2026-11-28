@@ -1,7 +1,7 @@
 {
     "name": "smartsync-backend",
     "version": "1.0.0",
-    "description": "Backend for SmartSync Services contact form",
+    "description": "Backend for Smart Sync Services contact form",
     "main": "server.js",
     "scripts": {
         "start": "node server.js"

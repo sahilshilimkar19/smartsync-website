@@ -1,5 +1,5 @@
 
-name: Deploy SmartSync Website
+name: Deploy Smart Sync Website
 
 on:
   workflow_dispatch:

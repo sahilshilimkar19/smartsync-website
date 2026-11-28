@@ -1,4 +1,4 @@
-# AWS Deployment Guide for SmartSync Website
+# AWS Deployment Guide for Smart Sync Website
 
 This guide walks you through deploying your Vite React Frontend (smartsync) and Node.js Backend (smartsync-backend) on a free-tier Ubuntu EC2 instance on AWS.
 

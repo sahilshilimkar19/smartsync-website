@@ -25,7 +25,7 @@ const contactLimiter = rateLimit({
 
 // Basic health check route for Railway
 app.get('/', (req, res) => {
-    res.send('SmartSync Services API is running');
+    res.send('Smart Sync Services API is running');
 });
 
 // Contact form endpoint
@@ -56,8 +56,8 @@ app.post('/api/contact', contactLimiter, async (req, res) => {
             from: process.env.EMAIL_USER || 'noreply@smartsyncservices.com',
             replyTo: email,
             to: CONTACT_TO_EMAIL,
-            subject: `SmartSync Web Inquiry: ${inquiryType} from ${name}`,
-            text: `You have received a new inquiry from the SmartSync website.\n\nName: ${name}\nEmail: ${email}\nInquiry Type: ${inquiryType}\n\nMessage:\n${message}`,
+            subject: `Smart Sync Web Inquiry: ${inquiryType} from ${name}`,
+            text: `You have received a new inquiry from the Smart Sync website.\n\nName: ${name}\nEmail: ${email}\nInquiry Type: ${inquiryType}\n\nMessage:\n${message}`,
         });
 
         console.log(`Successfully processed and emailed contact form submission from ${name} (${email})`);
