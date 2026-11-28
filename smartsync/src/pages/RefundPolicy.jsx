@@ -4,7 +4,7 @@ import LegalPage, { ExternalLink, MailLink, TelLink } from '../components/LegalP
 
 const RefundPolicy = () => (
     <LegalPage
-        pageTitle="Refund & Cancellation Policy | SmartSync Services"
+        pageTitle="Refund & Cancellation Policy | Smart Sync Services"
         title="Refund & Cancellation"
         accent="Policy"
         lastUpdated="29 October 2026"

@@ -27,7 +27,7 @@ const META = (
 
 const ComplaintRedressal = () => (
     <LegalPage
-        pageTitle="Complaint Redressal / Grievance Redressal Mechanism | SmartSync Services"
+        pageTitle="Complaint Redressal / Grievance Redressal Mechanism | Smart Sync Services"
         title="Grievance Redressal"
         accent="Mechanism"
         meta={META}

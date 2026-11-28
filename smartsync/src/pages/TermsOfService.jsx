@@ -29,7 +29,7 @@ const OFFICER_PHONE = '+91 75099 74402';
 
 const TermsOfService = () => (
     <LegalPage
-        pageTitle="Terms of Service | SmartSync Services"
+        pageTitle="Terms of Service | Smart Sync Services"
         title="Terms of"
         accent="Service"
         lastUpdated="29 October 2026"
@@ -80,7 +80,7 @@ const TermsOfService = () => (
             <ul>
                 <li>Fees for each service are shown on that service's page and confirmed in your client agreement. GST is charged in addition.</li>
                 <li>Our fees stay within the limits SEBI sets. Fees are collected in advance only with your consent, and for no more than one year.</li>
-                <li>Pay fees only through banking channels: our Razorpay payment pages or a transfer to SmartSync's own bank account. Never pay in cash or into anyone's personal account.</li>
+                <li>Pay fees only through banking channels: our Razorpay payment pages or a transfer to Smart Sync's own bank account. Never pay in cash or into anyone's personal account.</li>
                 <li>Cancellations and refunds follow our <Link to="/refund-policy" className="text-link legal-link">Refund &amp; Cancellation Policy</Link> and your client agreement.</li>
             </ul>
         </LegalSection>
@@ -95,7 +95,7 @@ const TermsOfService = () => (
         </LegalSection>
 
         <LegalSection {...clause(8)}>
-            <p>The website's content, including text, research, model portfolios, videos, graphics, and the SmartSync name and logo, belongs to SmartSync Services or its licensors. You may view and print it for your personal, non-commercial use. You may not copy, republish, distribute or commercially use it, or feed it into automated systems, without our written permission.</p>
+            <p>The website's content, including text, research, model portfolios, videos, graphics, and the Smart Sync name and logo, belongs to Smart Sync Services or its licensors. You may view and print it for your personal, non-commercial use. You may not copy, republish, distribute or commercially use it, or feed it into automated systems, without our written permission.</p>
         </LegalSection>
 
         <LegalSection {...clause(9)}>
@@ -104,9 +104,9 @@ const TermsOfService = () => (
                 <li>break any law or use the website for a fraudulent purpose;</li>
                 <li>try to gain unauthorised access to the website, its servers or its data, or interfere with its security or operation;</li>
                 <li>send spam or malicious code, or use bots or scrapers to collect content;</li>
-                <li>impersonate SmartSync Services or its staff, or submit false information through our forms.</li>
+                <li>impersonate Smart Sync Services or its staff, or submit false information through our forms.</li>
             </ul>
-            <p>Our official phone numbers and email addresses are the ones shown on this website. If someone claiming to be from SmartSync contacts you from any other number or address, do not share information or make payments, and report it to us.</p>
+            <p>Our official phone numbers and email addresses are the ones shown on this website. If someone claiming to be from Smart Sync contacts you from any other number or address, do not share information or make payments, and report it to us.</p>
         </LegalSection>
 
         <LegalSection {...clause(10)}>

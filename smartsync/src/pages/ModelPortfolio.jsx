@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X, Phone, Mail } from 'lucide-react';
 
 const ModelPortfolio = () => {
-    usePageTitle('Stock SIP Portfolio Advisory | SmartSync Services');
+    usePageTitle('Stock SIP Portfolio Advisory | Smart Sync Services');
     const [isModalOpen, setIsModalOpen] = useState(false);
     return (
         <div className="page-wrapper pt-32">

@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import '../components/Hero.css'; // Reusing some base styles
 
 const AboutUs = () => {
-    usePageTitle('About Us | SmartSync Services');
+    usePageTitle('About Us | Smart Sync Services');
     return (
         <div className="page-wrapper pt-32">
             <section className="section">
@@ -15,7 +15,7 @@ const AboutUs = () => {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.6 }}
                     >
-                        <h1 className="hero-title" style={{ fontSize: 'clamp(3rem, 6vw, 5rem)' }}>We are <span className="text-accent">SmartSync</span></h1>
+                        <h1 className="hero-title" style={{ fontSize: 'clamp(3rem, 6vw, 5rem)' }}>We are <span className="text-accent">Smart Sync</span></h1>
                         <p className="hero-subtitle mb-0" style={{ maxWidth: '800px' }}>
                             Invest boldly. Grow fearlessly. With Smart Sync Investment Advisory Services.
                         </p>

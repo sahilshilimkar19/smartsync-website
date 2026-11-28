@@ -28,7 +28,7 @@ const OFFICE = 'F-106, Shreedhar Auram, Beside Shivalay Parisar, Kudasan, Gandhi
 
 const PrivacyPolicy = () => (
     <LegalPage
-        pageTitle="Privacy Policy | SmartSync Services"
+        pageTitle="Privacy Policy | Smart Sync Services"
         title="Privacy"
         accent="Policy"
         lastUpdated="29 October 2026"
@@ -76,7 +76,7 @@ const PrivacyPolicy = () => (
                     <li><strong>Portfolio information you share:</strong> holding statements you send us so we can track and rebalance your portfolio.</li>
                     <li><strong>Fee payments:</strong> fees are paid through Razorpay on Razorpay's own pages. We receive the payment confirmation (name, amount, date and transaction reference) and the billing details needed for invoices and GST, but not your card, UPI or net-banking credentials.</li>
                 </ul>
-                <p>We never ask for the login IDs, passwords or OTPs of your trading, demat or bank accounts, and we do not access or operate your accounts. If anyone claiming to be from SmartSync asks for them, do not share them and report it to us.</p>
+                <p>We never ask for the login IDs, passwords or OTPs of your trading, demat or bank accounts, and we do not access or operate your accounts. If anyone claiming to be from Smart Sync asks for them, do not share them and report it to us.</p>
             </div>
             <div className="legal-sub">
                 <h3>3.4 Sensitive personal data</h3>

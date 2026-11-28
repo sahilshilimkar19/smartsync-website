@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 import { Home, ArrowRight } from 'lucide-react';
 
 const NotFound = () => {
-    usePageTitle('Page Not Found | SmartSync Services');
+    usePageTitle('Page Not Found | Smart Sync Services');
     return (
         <div className="page-wrapper" style={{ minHeight: '80vh', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <section className="section" style={{ width: '100%' }}>

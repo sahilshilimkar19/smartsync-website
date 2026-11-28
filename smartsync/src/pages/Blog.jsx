@@ -42,7 +42,7 @@ const blogPosts = [
 ];
 
 const Blog = () => {
-    usePageTitle('Blog | SmartSync Services');
+    usePageTitle('Blog | Smart Sync Services');
     return (
         <div className="page-wrapper pt-32">
             <section className="section">

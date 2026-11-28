@@ -50,7 +50,7 @@ const noteStyle = {
 };
 
 const MonthlyDisclosures = () => {
-    usePageTitle('Monthly Disclosures | SmartSync Services');
+    usePageTitle('Monthly Disclosures | Smart Sync Services');
     return (
         <div className="page-wrapper pt-32">
             <section className="section">

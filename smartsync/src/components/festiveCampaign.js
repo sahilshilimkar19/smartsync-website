@@ -3,7 +3,7 @@
 // own (Amavasya continues past sunrise), so the Diwali carousel stays up through it.
 const ist = (day) => Date.parse(`2026-11-${day}T00:00:00+05:30`);
 
-const WISHES = 'Warm wishes from all of us at SmartSync Services.';
+const WISHES = 'Warm wishes from all of us at Smart Sync Services.';
 const SEBI_NOTE = 'SEBI Registered Investment Adviser · INA000007881. Investments in securities market are subject to market risks. Read all the related documents carefully before investing.';
 const ADVISORY_TEXT = 'Research-led stock advisory, built around your goals and risk profile.';
 const LEARNING_TEXT = '150+ hours of video lessons on investing, used by nearly 7,000 investors.';

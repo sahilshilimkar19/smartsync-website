@@ -21,7 +21,7 @@ const LegalPage = ({ pageTitle, title, accent, lastUpdated, meta, sections, chil
                         {meta ?? (
                             <>
                                 <p className="legal-meta">
-                                    <strong>Smart Sync Investment Advisory Services</strong> (“SmartSync Services”, “we”, “us”, “our”), a partnership firm, SEBI Registered Investment Adviser, Registration No. INA000007881.
+                                    <strong>Smart Sync Investment Advisory Services</strong> (“Smart Sync Services”, “we”, “us”, “our”), a partnership firm, SEBI Registered Investment Adviser, Registration No. INA000007881.
                                 </p>
                                 <p className="legal-meta">Last updated: {lastUpdated}</p>
                             </>

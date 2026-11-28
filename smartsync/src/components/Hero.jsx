@@ -36,7 +36,7 @@ const Hero = () => {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.6, duration: 0.8 }}
                     >
-                        SmartSync Services is a premier advisory firm built on continuous learning, transparency, and deep fundamental analysis. Let us meticulously guide your wealth journey.
+                        Smart Sync Services is a premier advisory firm built on continuous learning, transparency, and deep fundamental analysis. Let us meticulously guide your wealth journey.
                     </motion.p>
 
                     <motion.div
@@ -49,7 +49,7 @@ const Hero = () => {
                             Explore Our Services
                         </a>
                         <Link to="/about-us" className="btn-secondary hero-btn">
-                            About SmartSync
+                            About Smart Sync
                             <ArrowRight size={18} />
                         </Link>
                     </motion.div>

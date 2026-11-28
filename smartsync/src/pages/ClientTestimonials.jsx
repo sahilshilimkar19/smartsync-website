@@ -21,7 +21,7 @@ const testimonials = [
 ];
 
 const ClientTestimonials = () => {
-    usePageTitle('Client Testimonials | SmartSync Services');
+    usePageTitle('Client Testimonials | Smart Sync Services');
     return (
         <div className="page-wrapper pt-32">
             <section className="section">

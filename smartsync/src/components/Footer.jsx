@@ -20,10 +20,10 @@ const Footer = () => {
                         </Link>
                         <p className="footer-slogan">Always in Sync with Your Investment Needs.</p>
                         <div className="social-links">
-                            <a href="https://x.com/SmartSyncServ" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="SmartSync Services on X (opens in a new tab)"><Twitter size={20} /></a>
-                            <a href="https://www.linkedin.com/company/smart-sync-services/" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="SmartSync Services on LinkedIn (opens in a new tab)"><Linkedin size={20} /></a>
-                            <a href="https://youtube.com/@smartsyncservices7803?si=lfrhpEBN2e0uxzvy" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="SmartSync Services on YouTube (opens in a new tab)"><Youtube size={20} /></a>
-                            <a href="https://www.instagram.com/smartsyncserv?igsh=MTR1bjIyeDl3Y3Z0eA==" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="SmartSync Services on Instagram (opens in a new tab)"><Instagram size={20} /></a>
+                            <a href="https://x.com/SmartSyncServ" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="Smart Sync Services on X (opens in a new tab)"><Twitter size={20} /></a>
+                            <a href="https://www.linkedin.com/company/smart-sync-services/" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="Smart Sync Services on LinkedIn (opens in a new tab)"><Linkedin size={20} /></a>
+                            <a href="https://youtube.com/@smartsyncservices7803?si=lfrhpEBN2e0uxzvy" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="Smart Sync Services on YouTube (opens in a new tab)"><Youtube size={20} /></a>
+                            <a href="https://www.instagram.com/smartsyncserv?igsh=MTR1bjIyeDl3Y3Z0eA==" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="Smart Sync Services on Instagram (opens in a new tab)"><Instagram size={20} /></a>
                         </div>
                     </div>
 
@@ -72,7 +72,7 @@ const Footer = () => {
                 </div>
 
                 <div className="footer-bottom">
-                    <p>&copy; {new Date().getFullYear()} SmartSync Services. SEBI Registered Investment Advisory firm (INA000007881).</p>
+                    <p>&copy; {new Date().getFullYear()} Smart Sync Services. SEBI Registered Investment Advisory firm (INA000007881).</p>
                     <div className="footer-legal">
                         <Link to="/privacy-policy">Privacy Policy</Link>
                         <Link to="/terms-of-service">Terms of Service</Link>

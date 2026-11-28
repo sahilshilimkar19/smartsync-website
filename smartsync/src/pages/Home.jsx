@@ -7,7 +7,7 @@ import Milestones from '../components/Milestones';
 import Testimonials from '../components/Testimonials';
 
 const Home = () => {
-    usePageTitle('SmartSync Services | SEBI Registered Investment Adviser');
+    usePageTitle('Smart Sync Services | SEBI Registered Investment Adviser');
     return (
         <>
             <FestiveCarousel />

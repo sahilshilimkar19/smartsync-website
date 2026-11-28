@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import './ContactUs.css';
 
 const ContactUs = () => {
-    usePageTitle('Contact Us | SmartSync Services');
+    usePageTitle('Contact Us | Smart Sync Services');
     const [formData, setFormData] = useState({
         name: '',
         email: '',
@@ -100,7 +100,7 @@ const ContactUs = () => {
                             <div style={{ marginBottom: '1.5rem' }}>
                                 <strong style={{ display: 'block', marginBottom: '0.25rem', fontFamily: 'var(--font-body)', fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Office Address</strong>
                                 <p style={{ fontSize: '1.05rem', lineHeight: 1.6 }}>
-                                    SmartSync Services<br />
+                                    Smart Sync Services<br />
                                     F-106, Shreedhar Auram,<br />
                                     Beside Shivalay Parisar, Kudasan,<br />
                                     Gandhinagar, Gujarat – 382421

@@ -47,7 +47,7 @@ const teamMembers = [
 ];
 
 const OurTeam = () => {
-    usePageTitle('Our Team | SmartSync Services');
+    usePageTitle('Our Team | Smart Sync Services');
     return (
         <div className="page-wrapper pt-32">
             <section className="section">

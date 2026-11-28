@@ -3,7 +3,7 @@ import usePageTitle from '../hooks/usePageTitle';
 import { motion } from 'framer-motion';
 
 const FlexiCapAdvisory = () => {
-    usePageTitle('Flexi-Cap Advisory Services | SmartSync Services');
+    usePageTitle('Flexi-Cap Advisory Services | Smart Sync Services');
     return (
         <div className="page-wrapper pt-32">
             <section className="section">

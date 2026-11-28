@@ -3,7 +3,7 @@ import usePageTitle from '../hooks/usePageTitle';
 import { motion } from 'framer-motion';
 
 const InvestorCharter = () => {
-    usePageTitle('Investor Charter | SmartSync Services');
+    usePageTitle('Investor Charter | Smart Sync Services');
     return (
         <div className="page-wrapper pt-32">
             <section className="section">
