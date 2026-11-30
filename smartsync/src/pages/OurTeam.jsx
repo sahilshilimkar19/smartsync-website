@@ -34,7 +34,8 @@ const teamMembers = [
     {
         name: "Sahil Shilimkar",
         role: "Senior AI/ML Developer",
-        image: "/team/sahil.jpeg",
+        image: "/team/sahil.jpg",
+        imagePosition: "center 10%",
         bio: "Sahil Shilimkar specializes in building intelligent systems powered by Artificial Intelligence and Machine Learning. He focuses on developing data-driven solutions that enhance research workflows, automate complex data analysis, and generate actionable insights from large financial datasets. With experience in predictive modeling, natural language processing, and data engineering, Sahil works on building scalable AI tools that support smarter decision-making and efficient information processing.",
     },
     {
